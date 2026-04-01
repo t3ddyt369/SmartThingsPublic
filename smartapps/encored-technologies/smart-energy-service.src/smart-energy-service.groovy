@@ -1170,7 +1170,7 @@ def getHtml() {
 		  <div id="this-month">
             <div class="card-header">
               <p class="st-title" id="korean-title-this">${thisMonthTitle}</p>
-              <button class="st-show" id="show">X</button>
+              <button aria-label="Close" class="st-show" id="show">X</button>
             </div>
             <div class="cards" id="my-card2"></div>
             <div class="cards" id="my-card3"></div>
@@ -1179,7 +1179,7 @@ def getHtml() {
           <div id="last-month">
             <div class="card-header">
               <p class="st-title" id="korean-title-last">${lastMonthTitle}</p>
-              <button class="st-show" id="show2">X</button>
+              <button aria-label="Close" class="st-show" id="show2">X</button>
             </div>
             <div class="cards" id="my-card4"></div>
           </div>
@@ -1187,7 +1187,7 @@ def getHtml() {
           <div id="progressive-step">
             <div class="card-header">
               <p class="st-title" id="korean-title-tier">${tierTitle}</p>
-              <button class="st-show" id="show3">X</button>
+              <button aria-label="Close" class="st-show" id="show3">X</button>
             </div>
             <div class="cards" id="my-card5"></div>
           </div>
@@ -1195,7 +1195,7 @@ def getHtml() {
           <div id="ranking">
             <div class="card-header">
               <p class="st-title" id="korean-title-ranking">${rankingTitle}</p>
-              <button class="st-show" id="show4">X</button>
+              <button aria-label="Close" class="st-show" id="show4">X</button>
             </div>
             <div class="cards" id="my-card6"></div>
           </div>
@@ -1203,7 +1203,7 @@ def getHtml() {
           <div id="plan">
             <div class="card-header">
               <p class="st-title" id="korean-title-plan">${planTitle}</p>
-              <button class="st-show" id="show5">X</button>
+              <button aria-label="Close" class="st-show" id="show5">X</button>
             </div>
             <div class="cards" id="my-card7"></div>
           </div>
@@ -1211,7 +1211,7 @@ def getHtml() {
           <div id="standby">
             <div class="card-header">
               <p class="st-title" id="korean-title-standby">${standbyTitle}</p>
-              <button class="st-show" id="show6">X</button>
+              <button aria-label="Close" class="st-show" id="show6">X</button>
             </div>
             <div class="cards" id="my-card8"></div>
           </div>

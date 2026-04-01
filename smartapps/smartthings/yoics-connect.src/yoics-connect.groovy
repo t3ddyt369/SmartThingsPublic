@@ -687,12 +687,12 @@ def foauth() {
 <form name="login" action="${buildUrl("", "authorize")}" method="post">
 User:
 <br>
-<input type="text" name="user" style="height: 50px;">
+<input type="text" name="user" aria-label="Username" required style="height: 50px;">
 <br>
 <br>
 Password:
 <br>
-<input type="password" name="password" style="height: 50px;">
+<input type="password" name="password" aria-label="Password" required style="height: 50px;">
 
 <input type="submit" value="Submit">
 </form>

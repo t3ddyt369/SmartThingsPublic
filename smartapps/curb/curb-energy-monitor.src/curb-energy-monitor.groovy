@@ -382,7 +382,7 @@ def connectionStatus(message, redirectUrl = null) {
 
   def html = """
   <!DOCTYPE html>
-  <html>
+  <html lang="en">
 
   <head>
       <meta name="viewport" content="width=640">

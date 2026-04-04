@@ -1223,21 +1223,26 @@ def getHtml() {
                 \$("#plan").slideUp();
                 \$("#standby").slideUp();
 
-                var UI = new Encored.UI({
-        
+                \$.ajax({
+                    url: "getInitialData",
+                    success: function(data) {
+                        var UI = new Encored.UI({
+
+                        });
+                        UI.renderCard({
+                           'cards': [{
+                            'id': 'ui:h:strealtime:v1',
+                            'params': {
+                                        'lang': data.language,
+                                        'useDemoLabel': 1,
+                                        'displayUnit': data.displayUnit
+                            }
+                            }],
+                            'accessToken': data.auth,
+                            'target': document.getElementById("my-card")
+                         });
+                    }
                 });
-                UI.renderCard({
-            	   'cards': [{
-                	'id': 'ui:h:strealtime:v1', 
-                    'params': {
-                                'lang': '${atomicState.language}', 
-                                'useDemoLabel': 1, 
-                                'displayUnit': '${displayUnit}'
-					}
-				    }], 
-                    'accessToken': '${atomicState.encoredAccessToken}', 
-                    'target': document.getElementById("my-card")
-			     });
           </script>
         <script src="${buildResourceUrl('javascript/app.js')}"></script>
         

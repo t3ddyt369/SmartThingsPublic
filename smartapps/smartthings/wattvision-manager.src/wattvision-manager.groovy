@@ -426,7 +426,7 @@ private getMyAccessToken() { return atomicState.accessToken ?: createAccessToken
 def connectionSuccessful(deviceName, iconSrc) {
 	def html = """
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta name="viewport" content="width=640">
 <title>Withings Connection</title>

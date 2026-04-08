@@ -602,7 +602,7 @@ private fail() {
 private connectionStatus(message) {
     def html = """
         <!DOCTYPE html>
-        <html>
+        <html lang="en">
         <head>
         <meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no, width=device-width height=device-height">
        
@@ -1065,12 +1065,12 @@ def getHtml() {
         }
 
         if (percent) {
-            rankImage = "<img id=\"image-rank\" src=\"https://s3-ap-northeast-1.amazonaws.com/smartthings-images/ranking_${percent}.svg\" />"
+            rankImage = "<img id=\"image-rank\" src=\"https://s3-ap-northeast-1.amazonaws.com/smartthings-images/ranking_${percent}.svg\" alt=\"Energy ranking ${percent}\" />"
             rankingShow = ""
         }
 
         if (tier) {
-            tierImage = "<img id=\"image-tier\" src=\"https://s3-ap-northeast-1.amazonaws.com/smartthings-images/tier_${tier}.svg\" />"
+            tierImage = "<img id=\"image-tier\" src=\"https://s3-ap-northeast-1.amazonaws.com/smartthings-images/tier_${tier}.svg\" alt=\"Billing tier ${tier}\" />"
             tierShow = ""
         }
 

@@ -94,7 +94,7 @@ def receiveToken() {
     
     def html = """
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta name="viewport" content="width=640">
 <title>Withings Connection</title>

@@ -1065,12 +1065,12 @@ def getHtml() {
         }
 
         if (percent) {
-            rankImage = "<img id=\"image-rank\" src=\"https://s3-ap-northeast-1.amazonaws.com/smartthings-images/ranking_${percent}.svg\" />"
+            rankImage = "<img id=\"image-rank\" src=\"https://s3-ap-northeast-1.amazonaws.com/smartthings-images/ranking_${percent}.svg\" alt=\"Ranking ${percent}%\" />"
             rankingShow = ""
         }
 
         if (tier) {
-            tierImage = "<img id=\"image-tier\" src=\"https://s3-ap-northeast-1.amazonaws.com/smartthings-images/tier_${tier}.svg\" />"
+            tierImage = "<img id=\"image-tier\" src=\"https://s3-ap-northeast-1.amazonaws.com/smartthings-images/tier_${tier}.svg\" alt=\"Tier ${tier}\" />"
             tierShow = ""
         }
 

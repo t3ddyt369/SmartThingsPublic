@@ -1,0 +1,3 @@
+## 2024-05-24 - HTML generation in Groovy SmartApps
+**Learning:** HTML strings generated inside Groovy SmartApps (e.g., for OAuth pages, dynamic tiles, or device configurations) do not get checked by traditional frontend linters, making it easy to miss standard web accessibility practices. Manually verify the presence of basic accessibility attributes like `alt` on images and `aria-label` on icon-only links.
+**Action:** When rendering HTML interfaces within SmartThings Groovy files, ensure accessibility standards are met by including appropriate ARIA attributes, semantic form validations, proper `alt` text for images, and specifying a `lang` attribute on the root HTML element (e.g., `<html lang="en">`).

@@ -349,10 +349,10 @@ def connectionStatus(message, redirectUrl = null) {
 
     def html = """
         <!DOCTYPE html>
-        <html>
+        <html lang="en">
         <head>
         <meta name="viewport" content="width=640">
-        <title>Withings Connection</title>
+        <title>Rachio Connection</title>
         <style type="text/css">
             @font-face {
                 font-family: 'Swiss 721 W01 Thin';
@@ -399,7 +399,7 @@ def connectionStatus(message, redirectUrl = null) {
         </head>
         <body>
             <div class="container">
-                <img src="https://rachio-media.s3.amazonaws.com/images/logo/rachio-logo-for-web-300px.png" width=\"150\" height=\"60\" />
+                <img src="https://rachio-media.s3.amazonaws.com/images/logo/rachio-logo-for-web-300px.png" alt="Rachio logo" width=\"150\" height=\"60\" />
                 <img src="https://s3.amazonaws.com/smartapp-icons/Partner/support/connected-device-icn%402x.png" alt="connected device icon" />
                 <img src="https://s3.amazonaws.com/smartapp-icons/Partner/support/st-logo%402x.png" alt="SmartThings logo" />
                 ${message}

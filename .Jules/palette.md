@@ -1,0 +1,3 @@
+## 2024-05-24 - Fix Legacy Copy-Paste Artifacts in Web Views
+**Learning:** Many SmartApps render internal HTML views (e.g., OAuth pages) using Groovy string interpolation. Several apps contained copy-pasted templates with incorrect `<title>` tags (e.g., "Withings Connection" used in Rachio, Life360, Wattvision, and Quirky connectors) and missing `lang` attributes on the `<html>` tags.
+**Action:** When auditing Groovy-rendered HTML within SmartApps, verify that page `<title>` tags match the specific partner application to fix common copy-paste errors from legacy templates, and ensure the root HTML element includes an appropriate `lang` attribute (e.g., `lang="en"`) for better accessibility.

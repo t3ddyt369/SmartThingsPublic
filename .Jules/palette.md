@@ -1,0 +1,3 @@
+## 2024-05-18 - Missing Alt Text and Incorrect Titles in SmartThings HTML
+**Learning:** SmartApps that render HTML (such as those providing an OAuth connect page or device configuration) often suffer from copy-paste errors (e.g. `<title>Withings Connection</title>` used for Rachio, Life360, Wattvision, Quirky) and missing accessibility traits (e.g. no `alt` text for images representing dynamic values like Energy Rank/Tier).
+**Action:** Audit `<title>` tags and image attributes in HTML rendered via Groovy (`def html = """<html>..."""`) to ensure accurate context and accessible alternatives for visually impaired users.

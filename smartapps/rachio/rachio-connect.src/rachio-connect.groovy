@@ -352,7 +352,7 @@ def connectionStatus(message, redirectUrl = null) {
         <html>
         <head>
         <meta name="viewport" content="width=640">
-        <title>Withings Connection</title>
+        <title>Rachio Connection</title>
         <style type="text/css">
             @font-face {
                 font-family: 'Swiss 721 W01 Thin';

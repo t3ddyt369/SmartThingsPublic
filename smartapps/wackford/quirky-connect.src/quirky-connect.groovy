@@ -249,7 +249,7 @@ def receivedToken() {
         <html>
         <head>
         <meta name="viewport" content="width=50%,height=50%,  user-scalable = yes">
-        <title>Withings Connection</title>
+        <title>Quirky Connection</title>
         <style type="text/css">
             @font-face {
                 font-family: 'Swiss 721 W01 Thin';

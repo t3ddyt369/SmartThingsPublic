@@ -349,10 +349,10 @@ def connectionStatus(message, redirectUrl = null) {
 
     def html = """
         <!DOCTYPE html>
-        <html>
+        <html lang="en">
         <head>
         <meta name="viewport" content="width=640">
-        <title>Withings Connection</title>
+        <title>Rachio Connection</title>
         <style type="text/css">
             @font-face {
                 font-family: 'Swiss 721 W01 Thin';

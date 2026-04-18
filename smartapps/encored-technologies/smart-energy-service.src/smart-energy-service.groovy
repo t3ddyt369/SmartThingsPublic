@@ -602,7 +602,7 @@ private fail() {
 private connectionStatus(message) {
     def html = """
         <!DOCTYPE html>
-        <html>
+        <html lang="en">
         <head>
         <meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no, width=device-width height=device-height">
        

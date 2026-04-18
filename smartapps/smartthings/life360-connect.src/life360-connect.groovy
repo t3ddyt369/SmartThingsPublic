@@ -94,10 +94,10 @@ def receiveToken() {
     
     def html = """
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta name="viewport" content="width=640">
-<title>Withings Connection</title>
+<title>Life360 Connection</title>
 <style type="text/css">
 	@font-face {
 		font-family: 'Swiss 721 W01 Thin';

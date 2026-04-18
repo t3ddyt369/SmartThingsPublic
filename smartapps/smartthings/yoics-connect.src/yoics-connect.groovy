@@ -664,7 +664,7 @@ private validUserAgent() {
 }
 
 def foauth() {
-	def html = """<html>
+	def html = """<html lang="en">
 <head>
 	<title>$inputQuery results</title>
 	<meta name="apple-mobile-web-app-capable" content="yes" />
@@ -718,7 +718,7 @@ def authorize() {
     	result = "Failed"
     }
 
-	def html = """<html>
+	def html = """<html lang="en">
 <head>
 	<title>$inputQuery results</title>
 	<meta name="apple-mobile-web-app-capable" content="yes" />

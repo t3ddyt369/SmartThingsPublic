@@ -429,7 +429,7 @@ def connectionSuccessful(deviceName, iconSrc) {
 <html>
 <head>
 <meta name="viewport" content="width=640">
-<title>Withings Connection</title>
+<title>Wattvision Connection</title>
 <style type="text/css">
 	@font-face {
 		font-family: 'Swiss 721 W01 Thin';

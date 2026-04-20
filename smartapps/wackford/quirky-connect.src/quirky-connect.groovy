@@ -172,7 +172,7 @@ def receiveToken() {
 
 	def html = """
         <!DOCTYPE html>
-        <html>
+        <html lang="en">
         <head>
         <meta name="viewport" content="width=50%,height=50%,  user-scalable = yes">
         <title>${getVendorName()} Connection</title>
@@ -246,10 +246,10 @@ def receivedToken() {
 
 	def html = """
         <!DOCTYPE html>
-        <html>
+        <html lang="en">
         <head>
         <meta name="viewport" content="width=50%,height=50%,  user-scalable = yes">
-        <title>Withings Connection</title>
+        <title>${getVendorName()} Connection</title>
         <style type="text/css">
             @font-face {
                 font-family: 'Swiss 721 W01 Thin';
